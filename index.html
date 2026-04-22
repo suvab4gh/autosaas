@@ -1,0 +1,548 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AutoSaaS — The Self-Monetizing SaaS Factory</title>
+  <meta name="description" content="Describe a SaaS idea. AutoSaaS generates, deploys, and monetizes it autonomously — then funds itself from revenue. The world's first closed-loop AI business engine." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,300;1,400&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav id="nav" class="nav-pill">
+    <div class="nav-inner">
+      <a href="#" class="nav-logo">
+        <span class="logo-dot"></span>
+        AutoSaaS
+      </a>
+      <div class="nav-links">
+        <a href="#how">How It Works</a>
+        <a href="#loop">The Loop</a>
+        <a href="#stack">Stack</a>
+        <a href="#pricing">Pricing</a>
+      </div>
+      <a href="#launch" class="nav-cta">
+        <span>Launch App</span>
+        <span class="cta-arrow">↗</span>
+      </a>
+      <button class="hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- MOBILE MENU -->
+  <div class="mobile-menu" id="mobileMenu">
+    <div class="mobile-menu-inner">
+      <a href="#how" class="mobile-link">How It Works</a>
+      <a href="#loop" class="mobile-link">The Loop</a>
+      <a href="#stack" class="mobile-link">Stack</a>
+      <a href="#pricing" class="mobile-link">Pricing</a>
+      <a href="#launch" class="mobile-link mobile-cta">Launch App ↗</a>
+    </div>
+  </div>
+
+  <main class="overflow-guard">
+
+    <!-- HERO -->
+    <section class="hero" id="hero">
+      <div class="hero-bg">
+        <div class="orb orb-purple"></div>
+        <div class="orb orb-emerald"></div>
+        <div class="orb orb-blue"></div>
+        <div class="noise-overlay"></div>
+      </div>
+      <div class="hero-content">
+        <div class="hero-eyebrow reveal">
+          <span class="eyebrow-dot"></span>
+          World's First Self-Monetizing SaaS Factory
+        </div>
+        <h1 class="hero-h1 reveal reveal-delay-1">
+          Your idea ships.<br />Then funds itself.
+        </h1>
+        <p class="hero-sub reveal reveal-delay-2">
+          Describe any SaaS product in plain English. AutoSaaS generates the code, deploys via Locus, injects a payment wall, and routes revenue back to cover its own hosting. Fully autonomous. Zero ops.
+        </p>
+        <div class="hero-ctas reveal reveal-delay-3">
+          <a href="#launch" class="btn-primary" id="hero-launch-btn">
+            <span>Build My SaaS</span>
+            <span class="btn-icon">↗</span>
+          </a>
+          <a href="#how" class="btn-ghost">See How It Works</a>
+        </div>
+        <div class="hero-stats reveal reveal-delay-4">
+          <div class="stat">
+            <span class="stat-num" data-target="60">0</span><span>s</span>
+            <span class="stat-label">Avg. deploy time</span>
+          </div>
+          <div class="stat-div"></div>
+          <div class="stat">
+            <span class="stat-num" data-target="100">0</span><span>%</span>
+            <span class="stat-label">Autonomous operation</span>
+          </div>
+          <div class="stat-div"></div>
+          <div class="stat">
+            <span class="stat-num" data-target="0">0</span><span> ops</span>
+            <span class="stat-label">Required from you</span>
+          </div>
+        </div>
+      </div>
+      <!-- LIVE TERMINAL -->
+      <div class="terminal-shell reveal reveal-delay-3">
+        <div class="terminal-outer">
+          <div class="terminal-inner">
+            <div class="terminal-bar">
+              <span class="t-dot t-red"></span>
+              <span class="t-dot t-yellow"></span>
+              <span class="t-dot t-green"></span>
+              <span class="t-title">autosaas — agent pipeline</span>
+            </div>
+            <div class="terminal-body" id="terminalBody">
+              <div class="t-line"><span class="t-prompt">$</span> <span class="t-cmd">autosaas build "Resume scoring SaaS for recruiters"</span></div>
+              <div class="t-line t-dim">Analyzing idea with Claude Sonnet...</div>
+              <div class="t-line"><span class="t-key">✦ SPEC</span> → <span class="t-val">ResumeRank AI · 3 routes · Postgres schema</span></div>
+              <div class="t-line t-dim">Generating full-stack code...</div>
+              <div class="t-line"><span class="t-key">✦ CODE</span> → <span class="t-val">React UI + FastAPI + 847 lines written</span></div>
+              <div class="t-line t-dim">Pushing to GitHub → triggering Locus deploy...</div>
+              <div class="t-line"><span class="t-key">✦ BUILD</span> → <span class="t-val">Service created · Postgres provisioned</span></div>
+              <div class="t-line"><span class="t-key">✦ LIVE </span> → <span class="t-green-val">https://resumerank.locus.sh ✅</span></div>
+              <div class="t-line t-dim">Injecting Checkout with Locus...</div>
+              <div class="t-line"><span class="t-key">✦ PAY  </span> → <span class="t-val">$2.00 / resume · wallet connected</span></div>
+              <div class="t-line t-dim">Enabling self-funding loop...</div>
+              <div class="t-line"><span class="t-key">✦ P&amp;L  </span> → <span class="t-green-val">Revenue: $0.00 · Costs: $0.25 · Net: -$0.25</span></div>
+              <div class="t-line t-blink">█</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- THE LOOP SECTION -->
+    <section class="loop-section" id="loop">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="eyebrow-tag">The Closed Economic Loop</div>
+          <h2 class="section-h2">Every step feeds the next.<br />Nothing escapes the loop.</h2>
+        </div>
+        <div class="loop-diagram reveal">
+          <div class="loop-step" data-step="1">
+            <div class="step-shell">
+              <div class="step-core">
+                <div class="step-num">01</div>
+                <div class="step-icon">💬</div>
+                <h3>Intake</h3>
+                <p>Describe your SaaS in plain English. Claude analyzes intent, generates app spec, DB schema, and architecture plan.</p>
+              </div>
+            </div>
+            <div class="step-arrow">→</div>
+          </div>
+          <div class="loop-step" data-step="2">
+            <div class="step-shell">
+              <div class="step-core">
+                <div class="step-num">02</div>
+                <div class="step-icon">⚙️</div>
+                <h3>Code Gen</h3>
+                <p>Full-stack code written autonomously — React frontend, FastAPI backend, Postgres schema, Dockerfile.</p>
+              </div>
+            </div>
+            <div class="step-arrow">→</div>
+          </div>
+          <div class="loop-step" data-step="3">
+            <div class="step-shell">
+              <div class="step-core">
+                <div class="step-num">03</div>
+                <div class="step-icon">🚀</div>
+                <h3>Deploy</h3>
+                <p>Locus Build API fires: project created, web service added, Postgres provisioned. Live URL returned in seconds.</p>
+              </div>
+            </div>
+            <div class="step-arrow">→</div>
+          </div>
+          <div class="loop-step" data-step="4">
+            <div class="step-shell">
+              <div class="step-core">
+                <div class="step-num">04</div>
+                <div class="step-icon">💳</div>
+                <h3>Monetize</h3>
+                <p>Agent auto-injects Checkout with Locus into the live app. Pricing set. End users pay. Revenue hits your wallet.</p>
+              </div>
+            </div>
+            <div class="step-arrow">→</div>
+          </div>
+          <div class="loop-step" data-step="5">
+            <div class="step-shell step-shell--highlight">
+              <div class="step-core">
+                <div class="step-num">05</div>
+                <div class="step-icon">♻️</div>
+                <h3>Self-Fund</h3>
+                <p>Hosting costs auto-deducted from wallet revenue. Net profit returned to you. The app pays for its own existence.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- BENTO FEATURES -->
+    <section class="bento-section" id="how">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="eyebrow-tag">Why AutoSaaS Wins</div>
+          <h2 class="section-h2">Nobody else closes the loop.</h2>
+        </div>
+        <div class="bento-grid reveal">
+          <!-- Card 1: large -->
+          <div class="bento-card bento-card--lg bento-card--dark">
+            <div class="bento-card-inner">
+              <div class="bento-label">The Closed Loop</div>
+              <h3 class="bento-h3">The only agent that<br />launches a business<br />and funds itself.</h3>
+              <div class="compare-table">
+                <div class="compare-row compare-row--head">
+                  <span>Platform</span><span>Generate</span><span>Deploy</span><span>Monetize</span><span>Self-Fund</span>
+                </div>
+                <div class="compare-row">
+                  <span>Vercel / Netlify</span><span class="x">✗</span><span class="check">✓</span><span class="x">✗</span><span class="x">✗</span>
+                </div>
+                <div class="compare-row">
+                  <span>Replit Agent</span><span class="check">✓</span><span class="check">✓</span><span class="x">✗</span><span class="x">✗</span>
+                </div>
+                <div class="compare-row">
+                  <span>Devin / SWE-Agent</span><span class="check">✓</span><span class="x">✗</span><span class="x">✗</span><span class="x">✗</span>
+                </div>
+                <div class="compare-row compare-row--winner">
+                  <span>AutoSaaS ✦</span><span class="check">✓</span><span class="check">✓</span><span class="check">✓</span><span class="check">✓</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 2 -->
+          <div class="bento-card bento-card--sm bento-card--glow">
+            <div class="bento-card-inner">
+              <div class="bento-label">Full Stack</div>
+              <div class="stack-pills">
+                <span class="pill pill--react">React</span>
+                <span class="pill pill--python">FastAPI</span>
+                <span class="pill pill--db">Postgres</span>
+                <span class="pill pill--docker">Docker</span>
+                <span class="pill pill--claude">Claude API</span>
+                <span class="pill pill--locus">Locus Build</span>
+                <span class="pill pill--checkout">Checkout w/ Locus</span>
+                <span class="pill pill--wallet">Locus Wallet</span>
+              </div>
+              <p class="bento-sub">Every layer of the Locus platform — used as one complete economic OS.</p>
+            </div>
+          </div>
+
+          <!-- Card 3 -->
+          <div class="bento-card bento-card--sm bento-card--metric">
+            <div class="bento-card-inner">
+              <div class="bento-label">Economics</div>
+              <div class="metric-big">$0.25</div>
+              <div class="metric-label">per service/month (hosting cost)</div>
+              <div class="metric-sub">One paying user covers costs forever. Everything else is profit.</div>
+              <div class="profit-bar">
+                <div class="profit-bar-fill" id="profitBarFill"></div>
+              </div>
+              <div class="profit-labels">
+                <span>Hosting: $0.25</span>
+                <span class="profit-green">Revenue: ∞</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 4 -->
+          <div class="bento-card bento-card--wide bento-card--code">
+            <div class="bento-card-inner">
+              <div class="bento-label">Agent Pipeline API Calls</div>
+              <pre class="code-block"><code><span class="c-comment"># Step 3: Deploy via Locus Build API</span>
+<span class="c-fn">POST</span> /api/apps/projects   <span class="c-str">→ create project</span>
+<span class="c-fn">POST</span> /api/apps/services   <span class="c-str">→ add web + postgres</span>
+<span class="c-fn">POST</span> /api/apps/deploy     <span class="c-str">→ trigger build</span>
+<span class="c-comment"># Returns: live_url, domain, service_id</span>
+
+<span class="c-comment"># Step 4: Inject Checkout with Locus</span>
+<span class="c-fn">agent</span>.inject_checkout(
+  app_url=live_url,
+  price=<span class="c-str">"$2.00"</span>,
+  per=<span class="c-str">"resume_scored"</span>
+)
+
+<span class="c-comment"># Step 5: Wire wallet auto-pay</span>
+<span class="c-fn">wallet</span>.enable_autopay(
+  source=<span class="c-str">"checkout_revenue"</span>,
+  target=<span class="c-str">"locus_hosting_bill"</span>
+)</code></pre>
+            </div>
+          </div>
+
+          <!-- Card 5 -->
+          <div class="bento-card bento-card--sm bento-card--dark2">
+            <div class="bento-card-inner">
+              <div class="bento-label">P&amp;L Dashboard</div>
+              <div class="pnl-chart" id="pnlChart">
+                <div class="pnl-bar-group">
+                  <div class="pnl-bar pnl-bar--rev" style="height:20%" title="Week 1"></div>
+                  <div class="pnl-bar pnl-bar--cost" style="height:85%"></div>
+                </div>
+                <div class="pnl-bar-group">
+                  <div class="pnl-bar pnl-bar--rev" style="height:45%"></div>
+                  <div class="pnl-bar pnl-bar--cost" style="height:85%"></div>
+                </div>
+                <div class="pnl-bar-group">
+                  <div class="pnl-bar pnl-bar--rev" style="height:75%"></div>
+                  <div class="pnl-bar pnl-bar--cost" style="height:85%"></div>
+                </div>
+                <div class="pnl-bar-group">
+                  <div class="pnl-bar pnl-bar--rev" style="height:120%" title="Profitable"></div>
+                  <div class="pnl-bar pnl-bar--cost" style="height:85%"></div>
+                </div>
+              </div>
+              <div class="pnl-legend">
+                <span class="leg leg--rev">Revenue</span>
+                <span class="leg leg--cost">Hosting Cost</span>
+              </div>
+              <div class="pnl-status">Break-even → Week 4 ✦</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- MARQUEE -->
+    <div class="marquee-section">
+      <div class="marquee-track">
+        <div class="marquee-inner" id="marqueeInner">
+          <span>Generate</span><span class="marquee-dot">✦</span>
+          <span>Deploy</span><span class="marquee-dot">✦</span>
+          <span>Monetize</span><span class="marquee-dot">✦</span>
+          <span>Self-Fund</span><span class="marquee-dot">✦</span>
+          <span>Scale</span><span class="marquee-dot">✦</span>
+          <span>Profit</span><span class="marquee-dot">✦</span>
+          <span>Generate</span><span class="marquee-dot">✦</span>
+          <span>Deploy</span><span class="marquee-dot">✦</span>
+          <span>Monetize</span><span class="marquee-dot">✦</span>
+          <span>Self-Fund</span><span class="marquee-dot">✦</span>
+          <span>Scale</span><span class="marquee-dot">✦</span>
+          <span>Profit</span><span class="marquee-dot">✦</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- DEMO SECTION -->
+    <section class="demo-section" id="demo">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="eyebrow-tag">Live Demo</div>
+          <h2 class="section-h2">Watch it build in real-time.</h2>
+          <p class="section-sub">Type an idea. Watch the agent fire every Locus API call — live.</p>
+        </div>
+        <div class="demo-shell reveal">
+          <div class="demo-outer">
+            <div class="demo-inner">
+              <div class="demo-input-area">
+                <label for="demoInput" class="demo-label">Describe your SaaS idea</label>
+                <div class="demo-input-row">
+                  <textarea id="demoInput" class="demo-textarea" rows="2" placeholder="e.g. A SaaS that converts Figma URLs into Tailwind CSS code for $5/export"></textarea>
+                  <button class="demo-run-btn" id="demoRunBtn">
+                    <span>Build It</span>
+                    <span class="btn-icon">▶</span>
+                  </button>
+                </div>
+              </div>
+              <div class="demo-output" id="demoOutput">
+                <div class="demo-stage" id="stageIntake">
+                  <div class="stage-header">
+                    <span class="stage-status stage-status--waiting" id="stIntake">○</span>
+                    <span class="stage-name">Intake &amp; Analysis</span>
+                  </div>
+                  <div class="stage-log" id="logIntake"></div>
+                </div>
+                <div class="demo-stage" id="stageCodegen">
+                  <div class="stage-header">
+                    <span class="stage-status stage-status--waiting" id="stCodegen">○</span>
+                    <span class="stage-name">Code Generation</span>
+                  </div>
+                  <div class="stage-log" id="logCodegen"></div>
+                </div>
+                <div class="demo-stage" id="stageDeploy">
+                  <div class="stage-header">
+                    <span class="stage-status stage-status--waiting" id="stDeploy">○</span>
+                    <span class="stage-name">Locus Deploy</span>
+                  </div>
+                  <div class="stage-log" id="logDeploy"></div>
+                </div>
+                <div class="demo-stage" id="stageMonetize">
+                  <div class="stage-header">
+                    <span class="stage-status stage-status--waiting" id="stMonetize">○</span>
+                    <span class="stage-name">Checkout Injection</span>
+                  </div>
+                  <div class="stage-log" id="logMonetize"></div>
+                </div>
+                <div class="demo-stage" id="stageFund">
+                  <div class="stage-header">
+                    <span class="stage-status stage-status--waiting" id="stFund">○</span>
+                    <span class="stage-name">Self-Funding Activated</span>
+                  </div>
+                  <div class="stage-log" id="logFund"></div>
+                </div>
+                <div class="demo-result" id="demoResult"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- STACK SECTION -->
+    <section class="stack-section" id="stack">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="eyebrow-tag">Architecture</div>
+          <h2 class="section-h2">Built on Locus.<br />Closed by design.</h2>
+        </div>
+        <div class="arch-grid reveal">
+          <div class="arch-layer">
+            <div class="arch-layer-label">Frontend</div>
+            <div class="arch-layer-card arch-layer-card--a">
+              <div class="arch-icon">⬡</div>
+              <div class="arch-name">Next.js (React)</div>
+              <div class="arch-desc">Input form, live deployment tracker, P&amp;L dashboard</div>
+            </div>
+          </div>
+          <div class="arch-arrow-v">↓</div>
+          <div class="arch-layer">
+            <div class="arch-layer-label">Agent Backend</div>
+            <div class="arch-layer-card arch-layer-card--b">
+              <div class="arch-icon">⬡</div>
+              <div class="arch-name">FastAPI + Claude API</div>
+              <div class="arch-desc">Orchestrates the full 5-step pipeline. Streams output.</div>
+            </div>
+          </div>
+          <div class="arch-arrow-v">↓</div>
+          <div class="arch-layer">
+            <div class="arch-layer-label">Locus Platform</div>
+            <div class="arch-locus-row">
+              <div class="arch-layer-card arch-layer-card--c">
+                <div class="arch-name">Build with Locus</div>
+                <div class="arch-desc">Deploy generated apps</div>
+              </div>
+              <div class="arch-layer-card arch-layer-card--c">
+                <div class="arch-name">Checkout with Locus</div>
+                <div class="arch-desc">Monetize end users</div>
+              </div>
+              <div class="arch-layer-card arch-layer-card--c">
+                <div class="arch-name">Locus Wallet</div>
+                <div class="arch-desc">Revenue → auto-pay hosting</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PRICING -->
+    <section class="pricing-section" id="pricing">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="eyebrow-tag">Pricing</div>
+          <h2 class="section-h2">One plan. Infinite SaaS businesses.</h2>
+        </div>
+        <div class="pricing-grid reveal">
+          <div class="pricing-card pricing-card--free">
+            <div class="pricing-card-inner">
+              <div class="pricing-tier">Starter</div>
+              <div class="pricing-price"><span class="price-num">$0</span><span class="price-per">/mo</span></div>
+              <div class="pricing-desc">For the hackathon. Build, deploy, and monetize one SaaS app free forever.</div>
+              <ul class="pricing-features">
+                <li>✦ 1 deployed app</li>
+                <li>✦ Full code generation</li>
+                <li>✦ Checkout injection</li>
+                <li>✦ Basic P&amp;L dashboard</li>
+                <li>✦ Self-funding loop</li>
+              </ul>
+              <a href="#launch" class="btn-outline">Get Started Free</a>
+            </div>
+          </div>
+          <div class="pricing-card pricing-card--pro">
+            <div class="pricing-card-inner">
+              <div class="pricing-badge">Most Popular</div>
+              <div class="pricing-tier">Factory</div>
+              <div class="pricing-price"><span class="price-num">$49</span><span class="price-per">/mo</span></div>
+              <div class="pricing-desc">For founders. Launch unlimited SaaS products and manage them all from one dashboard.</div>
+              <ul class="pricing-features">
+                <li>✦ Unlimited apps</li>
+                <li>✦ Custom domain injection</li>
+                <li>✦ Advanced monetization tiers</li>
+                <li>✦ Real-time P&amp;L analytics</li>
+                <li>✦ Priority Claude Sonnet access</li>
+                <li>✦ Webhook &amp; API access</li>
+              </ul>
+              <a href="#launch" class="btn-primary">Start Building</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA BANNER -->
+    <section class="cta-banner" id="launch">
+      <div class="cta-banner-bg">
+        <div class="orb orb-purple orb-sm"></div>
+        <div class="orb orb-emerald orb-sm"></div>
+      </div>
+      <div class="container">
+        <div class="cta-content reveal">
+          <div class="eyebrow-tag eyebrow-tag--light">Ready to ship?</div>
+          <h2 class="cta-h2">Everyone else is building<br />a fancier <em>git push</em>.</h2>
+          <p class="cta-sub">You're building the first AI agent that launches a business and funds itself. Stop reading. Start building.</p>
+          <a href="#demo" class="btn-primary btn-primary--xl" id="main-cta-btn">
+            <span>Launch AutoSaaS</span>
+            <span class="btn-icon">↗</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+      <div class="container footer-inner">
+        <div class="footer-brand">
+          <div class="footer-logo">
+            <span class="logo-dot"></span>
+            AutoSaaS
+          </div>
+          <div class="footer-tagline">The world's first self-monetizing SaaS factory.</div>
+        </div>
+        <div class="footer-links">
+          <div class="footer-col">
+            <div class="footer-col-title">Product</div>
+            <a href="#how">How It Works</a>
+            <a href="#loop">The Loop</a>
+            <a href="#demo">Live Demo</a>
+            <a href="#pricing">Pricing</a>
+          </div>
+          <div class="footer-col">
+            <div class="footer-col-title">Built on</div>
+            <a href="#">Locus Build API</a>
+            <a href="#">Checkout with Locus</a>
+            <a href="#">Locus Wallet</a>
+            <a href="#">Claude API</a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2025 AutoSaaS. Built for Build with Locus Hackathon.</span>
+        <span class="footer-hack">🏆 Hackathon Entry — Uses full Locus economic stack</span>
+      </div>
+    </footer>
+
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
